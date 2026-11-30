@@ -4,6 +4,7 @@ A small banking application created as part of my journey into backend developme
 This project is my practical learning space where I explore Java, programming fundamentals, and backend development step by step.
 
 Project started: 29 November 2026
+
 Project completed: ???
 
 ----------
