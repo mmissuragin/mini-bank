@@ -12,37 +12,37 @@ Day 1: 29 November 2026
 
 My first introduction to Java and programming fundamentals.
 
-  1. Installed and configured Java on my computer.
+1. Installed and configured Java on my computer.
 
-  2.Learned the basic syntax of Java.
+2.Learned the basic syntax of Java.
 
-  3.Studied loops, conditional statements, nested conditions, while loops, and for loops.
+3.Studied loops, conditional statements, nested conditions, while loops, and for loops.
   
-  4.Applied my knowledge in practice by building the first version of a console-based banking application.
+4.Applied my knowledge in practice by building the first version of a console-based banking application.
   
-  5.Implemented basic banking operations:
+5.Implemented basic banking operations:
   
-    Deposit money into an account.
+  Deposit money into an account.
   
-    Withdraw money from an account.
+  Withdraw money from an account.
   
-    Check the account balance.
+  Check the account balance.
 
 ----------
 Day 2: 30 November 2026
 
 Introduction to Object-Oriented Programming (OOP)
 
-  1.Learned the fundamentals of object-oriented programming:
+1.Learned the fundamentals of object-oriented programming:
   
-    What classes and objects are.
+  What classes and objects are.
     
-    How to create classes and objects.
+  How to create classes and objects.
     
-    The difference between classes and objects.
-    
-    How to access and modify object fields.
+  The difference between classes and objects.
   
-  2. Added an Account class and created two objects based on it in my banking application.
+  How to access and modify object fields.
   
-  3. Uploaded my project to GitHub and updated the README file.
+2. Added an Account class and created two objects based on it in my banking application.
+  
+3. Uploaded my project to GitHub and updated the README file.
