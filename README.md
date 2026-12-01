@@ -46,3 +46,24 @@ Introduction to Object-Oriented Programming (OOP)
   2. Added an Account class and created two objects based on it in my banking application.
     
   3. Uploaded my project to GitHub and updated the README file.
+
+----------
+Day 3: 1 December 2026
+
+Methods and access modifiers in Java.
+
+  1. Learned how to add methods to a class, how parameters and return types work (void, boolean), and the difference between public and private.
+
+  2. Refactored the banking application:
+
+    Moved the account logic from Main into the Account class.
+
+    Added showBalance(), deposit(int amount) and withdraw(int amount).
+
+    Made balance private, so it changes only through methods (encapsulation).
+
+    withdraw() returns a boolean, so Main decides what to show the user.
+
+    Rewrote the menu to work with a single Account object.
+
+  3. Worked with Git: created a separate branch for week 2 and pushed it to GitHub.
