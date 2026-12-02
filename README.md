@@ -67,3 +67,26 @@ Methods and access modifiers in Java.
     Rewrote the menu to work with a single Account object.
 
   3. Worked with Git: created a separate branch for week 2 and pushed it to GitHub.
+
+----------
+Day 4: 2 December 2026
+
+Constructors and the this keyword.
+
+  1. Learned how constructors work and what the this keyword is used for:
+
+    this.field to distinguish a field from a parameter with the same name.
+
+    this(...) to call another constructor of the same class (constructor chaining).
+
+    Constructor overloading: two constructors with the same name and different parameters.
+
+  2. Improved the banking application:
+
+    Added a constructor that sets the owner and the starting balance.
+
+    Added a default constructor that calls the main one through this(...).
+
+    A negative starting balance is replaced with 0.
+
+    deposit() and withdraw() reject zero and negative amounts and return a boolean, so Main decides what to show the user.

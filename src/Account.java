@@ -2,16 +2,36 @@ public class Account {
     String owner;
     private int balance;
 
+    public  Account()
+    {
+        this("Unknown", 0);
+    }
+
+    public Account(String owner, int balance){
+        this.owner = owner;
+        if (balance >= 0) {
+            this.balance = balance;
+        } else {
+            System.out.println("Balance cannot be negative. It has been set to 0.");
+            this.balance = 0;
+        }
+    }
+
     public void showBalance(){
         System.out.println("Your current balance: " + balance);
     }
 
-    public void deposit(int amount){
-        balance += amount;
+    public boolean deposit(int amount){
+        if (amount > 0){
+            balance += amount;
+            return true;
+        } else {
+            return false;
+        }
     }
 
     public boolean withdraw(int amount){
-        if (amount <= balance) {
+        if (amount > 0 && amount <= balance) {
             balance -= amount;
             return true;
         }

@@ -13,8 +13,7 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Account myAccount = new Account();
-        myAccount.deposit(100);
+        Account myAccount = new Account("Maksim", 1000);
 
         System.out.println("Welcome!");
         printMenu();
@@ -28,8 +27,11 @@ public class Main {
             } else if (a == 2) {
                 System.out.println("Enter the deposit amount:");
                 int depositAmount = in.nextInt();
-                myAccount.deposit(depositAmount);
-                System.out.println("Success. Deposit completed.");
+                if (myAccount.deposit(depositAmount)){
+                    System.out.println("Success. Deposit completed.");
+                } else {
+                    System.out.println("The amount must be at least 1. Please try again.");
+                }
                 myAccount.showBalance();
             } else if (a == 3) {
                 System.out.println("Enter the withdrawal amount:");
