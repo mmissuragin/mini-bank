@@ -1,5 +1,5 @@
 public class Account {
-    String owner;
+    private String owner;
     private int balance;
 
     public  Account()
@@ -14,6 +14,23 @@ public class Account {
         } else {
             System.out.println("Balance cannot be negative. It has been set to 0.");
             this.balance = 0;
+        }
+    }
+
+    public String getOwner(){
+        return owner;
+    }
+
+    public int getBalance(){
+        return balance;
+    }
+
+    public boolean setOwner(String owner){
+        if (!owner.isBlank()){
+            this.owner = owner;
+            return true;
+        } else{
+            return false;
         }
     }
 

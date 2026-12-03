@@ -90,3 +90,28 @@ Constructors and the this keyword.
     A negative starting balance is replaced with 0.
 
     deposit() and withdraw() reject zero and negative amounts and return a boolean, so Main decides what to show the user.
+
+----------
+Day 5: 3 December 2026
+
+Getters, setters and encapsulation.
+
+  1. Learned what getters and setters are and why they are used:
+
+    A getter reads a private field from outside the class.
+
+    A setter changes a private field through a validation check.
+
+    Why balance has a getter but no setter: it changes only through deposit() and withdraw(), where the rules are enforced.
+
+    String checks: isEmpty() vs isBlank().
+
+  2. Improved the banking application:
+
+    Made the owner field private.
+
+    Added getOwner() and getBalance().
+
+    Added setOwner(), which rejects empty and whitespace-only names and returns a boolean.
+
+    The welcome message now shows the owner name via getOwner().
