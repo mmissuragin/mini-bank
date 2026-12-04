@@ -115,3 +115,24 @@ Getters, setters and encapsulation.
     Added setOwner(), which rejects empty and whitespace-only names and returns a boolean.
 
     The welcome message now shows the owner name via getOwner().
+
+----------
+Day 6: 4 December 2026
+
+The static keyword.
+
+  1. Learned what static means and how it is used:
+
+    A static field belongs to the class and is shared by all objects; an instance field belongs to each object separately.
+
+    A static method is called on the class, without creating an object, and cannot access instance fields.
+
+    Why main() and printMenu() are static.
+
+  2. Improved the banking application:
+
+    Added a static counter lastAccountNumber, shared by all Account objects.
+
+    Every new account gets its own accountNumber, assigned in the constructor.
+
+    Added getAccountNumber(); the welcome message now shows the account number.

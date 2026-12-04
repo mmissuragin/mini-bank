@@ -1,13 +1,16 @@
 public class Account {
+    private static int lastAccountNumber;
+    private  int accountNumber;
     private String owner;
     private int balance;
 
-    public  Account()
-    {
+    public Account() {
         this("Unknown", 0);
     }
 
-    public Account(String owner, int balance){
+    public Account(String owner, int balance) {
+        lastAccountNumber++;
+        this.accountNumber = lastAccountNumber;
         this.owner = owner;
         if (balance >= 0) {
             this.balance = balance;
@@ -17,29 +20,33 @@ public class Account {
         }
     }
 
-    public String getOwner(){
+    public String getOwner() {
         return owner;
     }
 
-    public int getBalance(){
+    public int getBalance() {
         return balance;
     }
 
-    public boolean setOwner(String owner){
-        if (!owner.isBlank()){
+    public int getAccountNumber() {
+        return accountNumber;
+    }
+
+    public boolean setOwner(String owner) {
+        if (!owner.isBlank()) {
             this.owner = owner;
             return true;
-        } else{
+        } else {
             return false;
         }
     }
 
-    public void showBalance(){
+    public void showBalance() {
         System.out.println("Your current balance: " + balance);
     }
 
-    public boolean deposit(int amount){
-        if (amount > 0){
+    public boolean deposit(int amount) {
+        if (amount > 0) {
             balance += amount;
             return true;
         } else {
@@ -47,7 +54,7 @@ public class Account {
         }
     }
 
-    public boolean withdraw(int amount){
+    public boolean withdraw(int amount) {
         if (amount > 0 && amount <= balance) {
             balance -= amount;
             return true;
