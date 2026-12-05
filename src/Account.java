@@ -61,4 +61,20 @@ public class Account {
         }
         return false;
     }
+
+    @Override
+    public String toString(){
+        return "Account #" + accountNumber + ", owner: " + owner + ", balance: " + balance;
+    }
+
+    @Override
+    public boolean equals(Object obj){
+        if (this == obj){
+            return true;
+        } else if (obj instanceof Account other) {
+            return this.accountNumber == other.accountNumber;
+        } else {
+            return false;
+        }
+    }
 }

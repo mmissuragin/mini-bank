@@ -136,3 +136,26 @@ The static keyword.
     Every new account gets its own accountNumber, assigned in the constructor.
 
     Added getAccountNumber(); the welcome message now shows the account number.
+
+----------
+Day 7: 5 December 2026
+
+toString(), equals() and @Override.
+
+  1. Learned how Object methods are overridden in a class:
+
+    @Override marks a method that replaces one inherited from Object; the compiler reports a mistake in the signature.
+
+    toString() returns a readable description of an object; println(object) calls it automatically.
+
+    == compares references (is it the same object in memory), while equals() compares by the rule written in the method.
+
+    equals() takes an Object parameter, so the type is checked with instanceof first.
+
+    Pattern matching with instanceof (obj instanceof Account other).
+
+  2. Improved the banking application:
+
+    Added toString() to Account: "Account #1, owner: Maksim, balance: 1000".
+
+    Added equals() that compares accounts by accountNumber, because it is unique and never changes (owner and balance can both change).

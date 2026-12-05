@@ -14,8 +14,8 @@ public class Main {
     public static void main(String[] args) {
 
         Account myAccount = new Account("Maksim", 1000);
+        System.out.println(myAccount);
 
-        System.out.println("Welcome, " + myAccount.getOwner() + "! " + "Your account number is " + myAccount.getAccountNumber());
         printMenu();
 
         Scanner in = new Scanner(System.in);
