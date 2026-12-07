@@ -159,3 +159,18 @@ toString(), equals() and @Override.
     Added toString() to Account: "Account #1, owner: Maksim, balance: 1000".
 
     Added equals() that compares accounts by accountNumber, because it is unique and never changes (owner and balance can both change).
+
+----------
+Day 8: 7 December 2026
+
+Enums, LocalDateTime and the Transaction class.
+
+  1. Learned how enums work and when to use them instead of strings, and how to get the current date and time with LocalDateTime.
+
+  2. Improved the banking application:
+
+    Added the Transaction class with amount, type and creation time; it has no setters because a completed operation does not change.
+
+    Added the OperationType enum (DEPOSIT, WITHDRAWAL).
+
+    Every successful deposit() and withdraw() now creates a Transaction.

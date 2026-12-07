@@ -38,7 +38,7 @@ public class Account {
             return true;
         } else {
             return false;
-        }
+        } 
     }
 
     public void showBalance() {
@@ -48,6 +48,8 @@ public class Account {
     public boolean deposit(int amount) {
         if (amount > 0) {
             balance += amount;
+            Transaction newTransaction = new Transaction(amount, OperationType.DEPOSIT);
+            System.out.println(newTransaction);
             return true;
         } else {
             return false;
@@ -57,6 +59,8 @@ public class Account {
     public boolean withdraw(int amount) {
         if (amount > 0 && amount <= balance) {
             balance -= amount;
+            Transaction newTransaction = new Transaction(amount, OperationType.WITHDRAWAL);
+            System.out.println(newTransaction);
             return true;
         }
         return false;
