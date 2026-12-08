@@ -1,14 +1,14 @@
 public class Account {
     private static int lastAccountNumber;
     private  int accountNumber;
-    private String owner;
+    private Customer owner;
     private int balance;
 
     public Account() {
-        this("Unknown", 0);
+        this(new Customer("Unknown", "Unknown"), 0);
     }
 
-    public Account(String owner, int balance) {
+    public Account(Customer owner, int balance) {
         lastAccountNumber++;
         this.accountNumber = lastAccountNumber;
         this.owner = owner;
@@ -20,7 +20,7 @@ public class Account {
         }
     }
 
-    public String getOwner() {
+    public Customer getOwner() {
         return owner;
     }
 
@@ -32,13 +32,13 @@ public class Account {
         return accountNumber;
     }
 
-    public boolean setOwner(String owner) {
-        if (!owner.isBlank()) {
+    public boolean setOwner(Customer owner) {
+        if (owner != null){
             this.owner = owner;
             return true;
         } else {
             return false;
-        } 
+        }
     }
 
     public void showBalance() {
