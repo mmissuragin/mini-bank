@@ -174,3 +174,16 @@ Enums, LocalDateTime and the Transaction class.
     Added the OperationType enum (DEPOSIT, WITHDRAWAL).
 
     Every successful deposit() and withdraw() now creates a Transaction.
+
+----------
+Day 9: 9 December 2026
+
+Inheritance.
+
+  1. Learned how inheritance works: extends, super(...), protected, and the order of constructor calls (parent first, then child).
+
+  2. Improved the banking application:
+
+    Added CheckingAccount, which extends Account.
+
+    Added SavingsAccount with an interest rate and addInterest(), which uses the inherited deposit().
